@@ -23,7 +23,21 @@ Get metadata for 1 to many XBRL-instances in the Danish Business Authority's XBR
 </tr>
 <tr>
 <td VALIGN=TOP><strong>Returns</strong></td>
-<td>&nbsp;</td>
+<td>
+<b>dictionary or list of data</b>:</p>
+<blockquote>
+'_id': uniq identifier in the report index.<br>
+'dokumentType': Type of report.<br>
+'dokumentUrl': Url for the dokument in the cloud.<br>
+'offentliggoerelsesTidspunkt': Time of publication of report.<br>
+'offentliggoerelsestype': Type of publication.<br>
+'omgoerelse': 'Overturn: True/False<br>
+'regNummer': Greenland business number (if one)<br>
+'sagsNummer': Case number in Danish Business Authority<br>
+'startDato': Start date of report<br>
+'slutDato': End date of report<br>
+</blockquote>
+</td>
 </tr>
 </tbody>
 </table>
