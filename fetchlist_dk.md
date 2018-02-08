@@ -45,5 +45,6 @@ Get metadata for 1 to many XBRL-instances in the Danish Business Authority's XBR
 
 
 
-[Sample code](https://github.com/Niels-Peter/XBRL-AI/blob/master/example/test_xbrl_ai_dk.py)</strong></td>
+[Sample code]:(https://github.com/Niels-Peter/XBRL-AI/blob/master/example/test_xbrl_ai_dk.py)
+
 
