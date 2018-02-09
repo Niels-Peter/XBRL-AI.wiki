@@ -1,4 +1,4 @@
-Welcome to the XBRL-AI wiki!
+## Welcome to the XBRL-AI wiki!
 
 The purpuse off this project is to apply XBRL in AI and Machine learning, by usage of Python.
 
@@ -9,8 +9,9 @@ The project will be divided into 3 parts:
   * xbrl_ai_dk.py
 3. Sample of Machine Learning implementation based on this project
   * test_xbrl_ai_dk.py
+#
 
-## Why this project?
+### Why this project?
 
 Working with machine learning basicly comes down to one thing: y = f(X), y is what we want to predict, X is the input and f is the machine learning model. Unfortunately X hardly ever fits into to f. If we want to fit e.g. an XBRL-instance into to f, we need to prepare the data. XBRL needs a good representation to fit into AI and Machine learning.
 
