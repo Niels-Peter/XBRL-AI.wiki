@@ -12,3 +12,19 @@ The function has been tested on:
 * DK-GAAP: Danish Annual Reports
 * DK-IFRS: Danish IFRS Reports with extension
 * German GAAP: German Annual Reports
+
+### xbrldict_to_xbrl_54 (function)
+The purpose of this is to take any output from xbrlinstance_to_dict and turn it into a data dictiionary in the 5-4 format.
+
+The 5 keys are:
+* XBRL-concept extented with members from typed- og explicit dimension
+* Start date (or None)
+* End date or instant date
+* identifier from typed dimension(s) - if any
+* Unit or language code
+
+The 4 dataparts are:
+* Value
+* Precision
+* unit or Language
+* List of dimensions - if any
